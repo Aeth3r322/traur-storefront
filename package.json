@@ -1,0 +1,31 @@
+{
+  "name": "traur-storefront",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/orders.test.mjs && node tests/checkout-workers.mjs && node tests/http-inventory-integrity.mjs",
+    "test:browser": "node tests/browser-orders.mjs && node tests/browser-race.mjs",
+    "test:static": "node tests/browser-static.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.21",
+    "playwright-core": "^1.66.1",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "~5.8.3",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
